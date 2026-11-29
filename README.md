@@ -33,7 +33,7 @@ TravelMate is a travel itinerary planner website developed using HTML, CSS, and 
 
 🌐 Live Website
 
-"Visit TravelMate" (https://fascinating-palmier-88ef26.netlify.app/)
+"Visit TravelMate" https://lnkd.in/dGij2zTg
 
 👩‍💻 Developer
 
