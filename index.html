@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TravelMate - AI Travel Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HERO / COVER PAGE -->
+
+    <header class="hero">
+
+        <nav class="navbar">
+            <h2>🌍 TravelMate</h2>
+            <span>Your World, Your Journey</span>
+        </nav>
+
+        <div class="hero-content">
+
+            <p class="hero-tagline">
+                DISCOVER THE WORLD
+            </p>
+
+            <h1>
+                Your Journey.<br>
+                Your Story.
+            </h1>
+
+            <p class="hero-description">
+                Explore beautiful destinations, discover new
+                experiences and plan your perfect trip with TravelMate.
+            </p>
+
+            <a href="#planner" class="explore-btn">
+                ✈️ Explore Now
+            </a>
+
+        </div>
+
+        <div class="hero-bottom">
+            Discover • Explore • Experience
+        </div>
+
+    </header>
+
+
+<!-- POPULAR DESTINATIONS -->
+
+<section class="popular-section" id="popular">
+
+    <div class="popular-heading">
+        <p>EXPLORE THE WORLD</p>
+        <h2>🌍 Popular Destinations</h2>
+        <span>Find your next favourite destination.</span>
+    </div>
+
+    <div class="destination-grid">
+
+        <div class="destination-card">
+            <img
+                src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600"
+                alt="Goa beach"
+            >
+            <div class="destination-info">
+                <h3>Goa, India</h3>
+                <p>Beaches • Sunsets • Adventure</p>
+                <button type="button" class="destination-btn"
+                    data-destination="Goa, India">
+                    Explore Goa →
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img
+                src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600"
+                alt="Paris Eiffel Tower"
+            >
+            <div class="destination-info">
+                <h3>Paris, France</h3>
+                <p>Romance • Culture • Architecture</p>
+                <button type="button" class="destination-btn"
+                    data-destination="Paris, France">
+                    Explore Paris →
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img
+                src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600"
+                alt="Bali landscape"
+            >
+            <div class="destination-info">
+                <h3>Bali, Indonesia</h3>
+                <p>Nature • Temples • Beaches</p>
+                <button type="button" class="destination-btn"
+                    data-destination="Bali, Indonesia">
+                    Explore Bali →
+                </button>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img
+                src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600"
+                alt="Swiss mountain scenery"
+            >
+            <div class="destination-info">
+                <h3>Switzerland</h3>
+                <p>Mountains • Lakes • Nature</p>
+                <button type="button" class="destination-btn"
+                    data-destination="Switzerland">
+                    Explore Switzerland →
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+  <section class="features-section">
+
+    <div class="features-heading">
+        <p>TRAVEL SMARTER</p>
+        <h2>Why Choose TravelMate?</h2>
+        <span>Everything you need to plan a memorable journey.</span>
+    </div>
+
+    <div class="features-grid">
+
+        <div class="feature-card">
+            <div class="feature-icon">✨</div>
+            <h3>Smart Trip Planning</h3>
+            <p>Create a day-wise itinerary based on your destination and travel duration.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3>Budget Optimization</h3>
+            <p>Explore estimated expenses and useful money-saving suggestions.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🌍</div>
+            <h3>Worldwide Destinations</h3>
+            <p>Enter destinations from around the world and start planning.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🚍</div>
+            <h3>Transport Search</h3>
+            <p>Find transport search links for flights, trains and buses.</p>
+        </div>
+
+    </div>
+  </section>
+
+<!-- HOW IT WORKS SECTION -->
+
+<section class="how-section">
+
+    <div class="how-heading">
+        <p>PLAN YOUR JOURNEY</p>
+        <h2>How It Works</h2>
+        <span>Plan your next adventure in just three simple steps.</span>
+    </div>
+
+    <div class="steps-grid">
+
+        <div class="step-card">
+            <div class="step-number">01</div>
+            <div class="step-icon">📍</div>
+            <h3>Choose Your Destination</h3>
+            <p>Enter the place you want to explore.</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">02</div>
+            <div class="step-icon">🧳</div>
+            <h3>Customize Your Trip</h3>
+            <p>Select your travel days and budget.</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">03</div>
+            <div class="step-icon">✨</div>
+            <h3>Generate Your Itinerary</h3>
+            <p>Get your day-wise travel plan with TravelMate.</p>
+        </div>
+
+    </div>
+
+</section>
+
+  <!-- TESTIMONIALS SECTION -->
+
+<section class="testimonials-section">
+
+    <div class="testimonials-heading">
+        <p>TRAVELLER STORIES</p>
+        <h2>What Travellers Say</h2>
+        <span>Sample reviews showing the TravelMate experience.</span>
+    </div>
+
+    <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Planning my trip became so simple. I loved the day-wise itinerary!"</p>
+            <h3>Rahul Sharma</h3>
+            <span>Goa Traveller</span>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"The budget suggestions helped me organize my travel expenses."</p>
+            <h3>Priya Patel</h3>
+            <span>Paris Traveller</span>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"A simple and useful way to explore destinations and plan journeys."</p>
+            <h3>Arjun Mehta</h3>
+            <span>Bali Traveller</span>
+        </div>
+
+    </div>
+
+</section>
+  
+    <main>
+
+        <!-- TRIP DETAILS -->
+
+        <section class="planner-section" id="planner">
+
+            <h2>✈️ Plan Your Trip</h2>
+
+            <label for="destination">
+                Enter Your Destination:
+            </label>
+
+            <input
+                type="text"
+                id="destination"
+                list="destinationSuggestions"
+                placeholder="Search any city or country worldwide"
+                autocomplete="off"
+            >
+
+            <datalist id="destinationSuggestions">
+
+                <option value="Goa, India"></option>
+                <option value="Mumbai, India"></option>
+                <option value="Jaipur, India"></option>
+                <option value="Manali, India"></option>
+                <option value="Pune, India"></option>
+
+                <option value="Paris, France"></option>
+                <option value="London, United Kingdom"></option>
+                <option value="Tokyo, Japan"></option>
+                <option value="Dubai, UAE"></option>
+                <option value="Bali, Indonesia"></option>
+                <option value="New York, USA"></option>
+                <option value="Singapore"></option>
+                <option value="Rome, Italy"></option>
+                <option value="Bangkok, Thailand"></option>
+                <option value="Sydney, Australia"></option>
+
+            </datalist>
+
+            <p class="destination-hint">
+                🌎 Explore destinations anywhere in the world.
+                You can also enter a destination manually.
+            </p>
+
+
+            <label for="days">Number of Days:</label>
+
+            <input
+                type="number"
+                id="days"
+                min="1"
+                placeholder="Enter number of days"
+            >
+
+
+            <label for="budget">Your Total Budget (₹):</label>
+
+            <input
+                type="number"
+                id="budget"
+                min="1"
+                placeholder="Enter your budget"
+            >
+
+
+            <button id="generateBtn">
+                ✨ Generate My Trip
+            </button>
+
+        </section>
+
+
+        <!-- TRIP RESULTS -->
+
+        <section class="result-section">
+
+            <div id="result"></div>
+
+        </section>
+
+
+        <!-- SMART TRAVEL RECOMMENDATIONS -->
+
+        <section class="recommendation-section">
+
+            <div id="smartRecommendations">
+
+                <h2>✨ Smart Travel Recommendations</h2>
+
+                <p>
+                    Personalized suggestions for your trip
+                    will appear here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BUDGET OPTIMIZATION -->
+
+        <section class="budget-optimization-section">
+
+            <div id="budgetOptimization">
+
+                <h2>💰 Budget Optimization</h2>
+
+                <p>
+                    Suggestions to help you save money
+                    during your trip will appear here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRANSPORT BOOKING SEARCH -->
+
+        <section class="booking-section">
+
+            <h2>🚍 Travel Booking Search</h2>
+
+
+            <label for="startingCity">
+                🏙️ Starting City:
+            </label>
+
+            <input
+                type="text"
+                id="startingCity"
+                placeholder="Enter your starting city"
+                value="Amravati"
+            >
+
+
+            <label for="travelDate">
+                Select Departure Date:
+            </label>
+
+            <input
+                type="date"
+                id="travelDate"
+            >
+
+
+            <label for="returnDate">
+                Select Return Date:
+            </label>
+
+            <input
+                type="date"
+                id="returnDate"
+            >
+
+
+            <p>Select your transport:</p>
+
+
+            <button id="flightBtn">
+                ✈️ Search Flights
+            </button>
+
+            <button id="googleFlightsBtn">
+                ✈️ Search Flights on Google Flights
+            </button>
+
+
+            <button id="trainBtn">
+                🚆 Search Trains
+            </button>
+
+            <button id="irctcBtn">
+                🚆 Search Trains on IRCTC
+            </button>
+
+
+            <button id="busBtn">
+                🚌 Search Buses
+            </button>
+
+            <button id="redBusBtn">
+                🚌 Search Buses on RedBus
+            </button>
+
+
+            <p id="bookingMessage"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+  <footer class="main-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>🌍 TravelMate</h2>
+            <p>
+                Your journey, your story.
+                Discover beautiful destinations and
+                plan unforgettable adventures.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#planner">Plan Your Trip</a>
+            <a href="#">Popular Destinations</a>
+            <a href="#">How It Works</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Explore More</h3>
+            <p>✈️ Discover New Places</p>
+            <p>🧳 Plan Your Journey</p>
+            <p>🌍 Explore The World</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 TravelMate | All Rights Reserved 🌍</p>
+        <p>Made with ❤️ for Travel Lovers</p>
+    </div>
+
+  </footer>
+
+
+    <!-- JAVASCRIPT -->
+<!-- BACK TO TOP BUTTON -->
+
+<button id="backToTop" title="Back to Top">
+    ↑
+</button>
+    
+  <script src="script.js"></script>
+
+</body>
+
+</html>
